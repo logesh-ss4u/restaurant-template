@@ -1,0 +1,3 @@
+# Page TSconfig of the restaurant template
+@import 'EXT:restaurant_template/Configuration/TsConfig/Page/RTE.tsconfig'
+@import 'EXT:restaurant_template/Configuration/TsConfig/Page/BackendLayouts/*.tsconfig'

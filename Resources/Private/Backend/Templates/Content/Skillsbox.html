@@ -1,0 +1,18 @@
+<f:if condition="{processedRow.tx_restauranttemplate_contacttitletop}">
+    <strong><f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tt_content.tx_restauranttemplate_contacttitletop" /></strong>
+    {processedRow.tx_restauranttemplate_contacttitletop}<br>
+</f:if>
+<f:if condition="{processedRow.tx_restauranttemplate_contacttitlebottom}">
+    <strong><f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tt_content.tx_restauranttemplate_contacttitlebottom" /></strong>
+    {processedRow.tx_restauranttemplate_contacttitlebottom}<br>
+</f:if>
+<f:if condition="{processedRow.tx_restauranttemplate_skillnamebox}">
+    <strong><f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tt_content.tx_restauranttemplate_skillnamebox" /></strong>
+<br><f:for each="{processedRow.tx_restauranttemplate_skillnamebox}" as="item">
+    <ul>
+        <li>
+            <f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tx_restauranttemplate_skillnamebox.tx_restauranttemplate_skillname" /> {item.tx_restauranttemplate_skillname}<br/>
+        </li>
+    </ul>
+</f:for>
+</f:if>

@@ -1,0 +1,31 @@
+<?php
+
+$EM_CONF[$_EXTKEY] = [
+    'title' => 'Restaurant - One page responsive template',
+    'description' => 'One page responsive template for restaurants, bakeries, small businesses and startups. IMPORTANT: works ONLY in a fresh TYPO3 installation - the demo data replaces existing pages and content. Support: typo3support@softsolutions4u.com',
+    'category' => 'distribution',
+    'state' => 'stable',
+    'author' => 'Soft Solutions4U',
+    'author_email' => 'typo3support@softsolutions4u.com',
+    'author_company' => 'Soft Solutions4U',
+    'version' => '2.1.0',
+    'constraints' => [
+        'depends' => [
+            'php' => '8.2.0-8.5.99',
+            'typo3' => '13.4.0-14.3.99',
+            'fluid_styled_content' => '13.4.0-14.3.99',
+            'rte_ckeditor' => '13.4.0-14.3.99',
+            'form' => '13.4.0-14.3.99',
+        ],
+        'conflicts' => [],
+        'suggests' => [
+            'go_maps_ext' => '8.1.0-0.0.0',
+            'cs_seo' => '9.0.0-0.0.0',
+        ],
+    ],
+    'autoload' => [
+        'psr-4' => [
+            'RestaurantTemplate\\RestaurantTemplate\\' => 'Classes/',
+        ],
+    ],
+];

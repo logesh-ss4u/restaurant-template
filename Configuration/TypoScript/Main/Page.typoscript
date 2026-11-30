@@ -1,0 +1,108 @@
+##############
+#### PAGE ####
+##############
+page = PAGE
+page {
+    typeNum = 0
+    shortcutIcon = EXT:restaurant_template/Resources/Public/Icons/favicon.ico
+
+    10 = FLUIDTEMPLATE
+    10 {
+        templateName = TEXT
+        templateName.stdWrap.cObject = CASE
+        templateName.stdWrap.cObject {
+            key.data = pagelayout
+
+            default = TEXT
+            default.value = Default
+
+            pagets__restaurant_template_default = TEXT
+            pagets__restaurant_template_default.value = Default
+
+            pagets__restaurant_template_Error = TEXT
+            pagets__restaurant_template_Error.value = Error
+        }
+        templateRootPaths {
+            0 = EXT:restaurant_template/Resources/Private/Templates/Page/
+            10 = {$page.fluidtemplate.templateRootPath}
+        }
+        partialRootPaths {
+            0 = EXT:restaurant_template/Resources/Private/Partials/Page/
+            10 = {$page.fluidtemplate.partialRootPath}
+        }
+        layoutRootPaths {
+            0 = EXT:restaurant_template/Resources/Private/Layouts/Page/
+            10 = {$page.fluidtemplate.layoutRootPath}
+        }
+        settings {
+            homePageUid = {$plugin.tx_restauranttemplate.settings.homePageUid}
+        }
+        dataProcessing {
+            10 = files
+            10 {
+                references.fieldName = media
+            }
+            20 = menu
+            20 {
+                levels = 2
+                includeSpacer = 1
+                as = mainnavigation
+            }
+        }
+    }
+
+    meta {
+        viewport = {$page.meta.viewport}
+        robots = {$page.meta.robots}
+        apple-mobile-web-app-capable = {$page.meta.apple-mobile-web-app-capable}
+        description = {$page.meta.description}
+        description.override.field = description
+        keywords = {$page.meta.keywords}
+        keywords.override.field = keywords
+        author = {$page.meta.author}
+        author.override.field = author
+    }
+
+    includeCSSLibs {
+        googlefont1 = https://fonts.googleapis.com/css?family=Cormorant+Garamond:700italic%7CMontserrat:600%7CSacramento:400%7COpen+Sans:300
+        googlefont1.external = 1
+        googlefont2 = https://fonts.googleapis.com/css?family=Montserrat:200,300,300italic,regular,italic,600,600italic,700,700italic
+        googlefont2.external = 1
+        googlefont3 = https://fonts.googleapis.com/css?family=Cormorant+Garamond:300,300italic,regular,italic,600,600italic,700,700italic
+        googlefont3.external = 1
+    }
+
+    includeCSS {
+        restaurant_template_layout = EXT:restaurant_template/Resources/Public/Css/layout.css
+        isotope = EXT:restaurant_template/Resources/Public/Css/isotope.css
+        restaurant_template_form = EXT:restaurant_template/Resources/Public/Css/form.css
+    }
+
+    includeJSFooterlibs {
+        jquery = https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js
+        jquery.external = 1
+    }
+
+    includeJSFooter {
+        restaurant_template_scripts = EXT:restaurant_template/Resources/Public/JavaScript/Src/main.js
+        superslides = EXT:restaurant_template/Resources/Public/JavaScript/jquery.superslides.min.js
+        isotope = EXT:restaurant_template/Resources/Public/JavaScript/jquery.isotope.min.js
+        nav = EXT:restaurant_template/Resources/Public/JavaScript/jquery.nav.js
+        magnific-popup = EXT:restaurant_template/Resources/Public/JavaScript/jquery.magnific-popup.js
+        hoverdir = EXT:restaurant_template/Resources/Public/JavaScript/jquery.hoverdir.js
+        portfolio = EXT:restaurant_template/Resources/Public/JavaScript/portfolio.js
+    }
+}
+
+
+################
+#### CONFIG ####
+################
+config {
+    doctype = html5
+    pageTitleFirst = 1
+    cache_period = 86400
+    sendCacheHeaders = {$config.sendCacheHeaders}
+    disablePrefixComment = 1
+    headerComment = {$config.headerComment}
+}

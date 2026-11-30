@@ -1,0 +1,46 @@
+plugin.tx_restauranttemplate {
+    settings {
+        # cat=restaurant_template/basic/10; type=int+; label=Home page uid: page that holds the logo (used on the 404 page)
+        homePageUid = 2
+    }
+    view {
+        # cat=restaurant_template/file/10; type=string; label=Path to content element templates (FE)
+        templateRootPath =
+        # cat=restaurant_template/file/20; type=string; label=Path to content element partials (FE)
+        partialRootPath =
+        # cat=restaurant_template/file/30; type=string; label=Path to content element layouts (FE)
+        layoutRootPath =
+    }
+}
+
+page {
+    fluidtemplate {
+        # cat=restaurant_template/file/40; type=string; label=Path to page templates (FE)
+        templateRootPath =
+        # cat=restaurant_template/file/50; type=string; label=Path to page partials (FE)
+        partialRootPath =
+        # cat=restaurant_template/file/60; type=string; label=Path to page layouts (FE)
+        layoutRootPath =
+    }
+    meta {
+        # cat=restaurant_template/meta/10; type=string; label=Meta description
+        description = We take pride in our interdisciplinary approach in crafting beautiful, functional and engaging work that delights and delivers results. We like to create things with fun, like-minded people. Feel free to say hello!
+        # cat=restaurant_template/meta/20; type=string; label=Meta author
+        author =
+        # cat=restaurant_template/meta/30; type=string; label=Meta keywords
+        keywords =
+        # cat=restaurant_template/meta/40; type=string; label=Meta viewport
+        viewport = width=device-width, initial-scale=1
+        # cat=restaurant_template/meta/50; type=string; label=Meta robots
+        robots = index,follow
+        # cat=restaurant_template/meta/60; type=string; label=Meta apple-mobile-web-app-capable
+        apple-mobile-web-app-capable = no
+    }
+}
+
+config {
+    # cat=restaurant_template/config/10; type=boolean; label=Send cache headers
+    sendCacheHeaders = 1
+    # cat=restaurant_template/config/20; type=string; label=HTML header comment
+    headerComment = build by sitepackagebuilder.com
+}

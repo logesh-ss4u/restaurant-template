@@ -1,0 +1,39 @@
+<f:if condition="{processedRow.tx_restauranttemplate_bannertitle}">
+    <strong><f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tt_content.tx_restauranttemplate_bannertitle" /></strong>
+    {processedRow.tx_restauranttemplate_bannertitle}<br>
+</f:if>
+<f:if condition="{processedRow.tx_restauranttemplate_bannersubtitle}">
+    <strong><f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tt_content.tx_restauranttemplate_bannersubtitle" /></strong>
+    {processedRow.tx_restauranttemplate_bannersubtitle}<br>
+</f:if>
+<f:if condition="{processedRow.tx_restauranttemplate_bannertitlesbox}">
+    <strong><f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tt_content.tx_restauranttemplate_bannertitlesbox" /></strong>
+<br><f:for each="{processedRow.tx_restauranttemplate_bannertitlesbox}" as="item">
+    <ul>
+        <li>
+            <f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tx_restauranttemplate_bannertitlesbox.tx_restauranttemplate_bannertitle" /> {item.tx_restauranttemplate_bannertitle}<br/>
+        </li>
+    </ul>
+</f:for>
+</f:if>
+<f:if condition="{processedRow.tx_restauranttemplate_bannerbutton}">
+    <strong><f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tt_content.tx_restauranttemplate_bannerbutton" /></strong>
+    {processedRow.tx_restauranttemplate_bannerbutton}<br>
+</f:if>
+<f:if condition="{processedRow.tx_restauranttemplate_bannerimagesbox}">
+    <strong><f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tt_content.tx_restauranttemplate_bannerimagesbox" /></strong>
+<br><f:for each="{processedRow.tx_restauranttemplate_bannerimagesbox}" as="item">
+    <ul>
+        <li>
+            <f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tx_restauranttemplate_bannerimagesbox.tx_restauranttemplate_bannerimage" /><br/>
+<f:for each="{item.tx_restauranttemplate_bannerimage}" as="item_item">
+    <ul>
+        <li>
+            <f:translate key="LLL:EXT:core/Resources/Private/Language/locallang_tca.xlf:sys_file_reference.uid_local" /> {item_item.name}<br/>
+        </li>
+    </ul>
+</f:for>
+        </li>
+    </ul>
+</f:for>
+</f:if>

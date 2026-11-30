@@ -1,0 +1,5 @@
+name: restaurant-template/site
+label: 'Restaurant Template'
+dependencies:
+  - typo3/fluid-styled-content
+  - typo3/form

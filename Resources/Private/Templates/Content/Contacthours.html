@@ -1,0 +1,25 @@
+<div class="foot-third dontHide">
+  <div class="f-title-one"><f:if condition="{data.tx_restauranttemplate_contacttitlehoursone}">{data.tx_restauranttemplate_contacttitlehoursone}</f:if></div>
+  <div class="f-title-two"><f:if condition="{data.tx_restauranttemplate_contacttitlehourstwo}">{data.tx_restauranttemplate_contacttitlehourstwo}</f:if></div>
+  <div class="f-data hour-1">
+    <img src="{f:uri.resource(path: 'EXT:restaurant_template/Resources/Public/Images/hours-ico.png')}" alt="">
+    <f:if condition="{data.tx_restauranttemplate_row1hoursleft}">{data.tx_restauranttemplate_row1hoursleft}</f:if> 
+    <span><f:if condition="{data.tx_restauranttemplate_row1hoursright}">{data.tx_restauranttemplate_row1hoursright}</f:if></span>
+  </div>
+  
+  <div class="f-data hour-2">
+    <img src="{f:uri.resource(path: 'EXT:restaurant_template/Resources/Public/Images/hours-ico.png')}" alt=""> 
+    <f:if condition="{data.tx_restauranttemplate_row2hoursleft}">{data.tx_restauranttemplate_row2hoursleft}</f:if> 
+    <span><f:if condition="{data.tx_restauranttemplate_row2hoursright}">{data.tx_restauranttemplate_row2hoursright}</f:if></span>
+  </div>
+  
+  <div class="f-data hour-3">
+    <img src="{f:uri.resource(path: 'EXT:restaurant_template/Resources/Public/Images/hours-ico.png')}" alt=""> 
+    <f:if condition="{data.tx_restauranttemplate_row3hoursleft}">{data.tx_restauranttemplate_row3hoursleft}</f:if>
+    <span><f:if condition="{data.tx_restauranttemplate_row3hoursright}">{data.tx_restauranttemplate_row3hoursright}</f:if></span>
+  </div>  
+</div>
+
+
+
+

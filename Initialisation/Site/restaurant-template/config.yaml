@@ -1,0 +1,22 @@
+base: /
+rootPageId: 1
+websiteTitle: 'Restaurant Template'
+dependencies:
+  - restaurant-template/site
+languages:
+  -
+    title: English
+    enabled: true
+    languageId: 0
+    base: /
+    locale: en_US.UTF-8
+    navigationTitle: EN
+    flag: us
+    websiteTitle: ''
+errorHandling:
+  -
+    errorCode: 404
+    errorHandler: Page
+    errorContentSource: 't3://page?uid=8'
+routes: {  }
+settings: {  }

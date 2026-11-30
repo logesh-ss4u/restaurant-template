@@ -1,0 +1,13 @@
+# Backend layout "Error" (404 page). Page property value: pagets__restaurant_template_Error
+mod.web_layout.BackendLayouts.restaurant_template_Error {
+    title = LLL:EXT:restaurant_template/Resources/Private/Language/locallang.xlf:backend_layout.Error
+    config.backend_layout {
+        colCount = 1
+        rowCount = 1
+        rows.1.columns.1 {
+            name = Error
+            colPos = 1
+            identifier = error
+        }
+    }
+}

@@ -1,0 +1,6 @@
+# TypoScript setup of the restaurant template
+# (requires fluid_styled_content and form, included by the site set dependencies or Configuration/TypoScript/setup.typoscript)
+@import 'EXT:restaurant_template/Configuration/TypoScript/Main/DynamicContent.typoscript'
+@import 'EXT:restaurant_template/Configuration/TypoScript/Main/ContentElements.typoscript'
+@import 'EXT:restaurant_template/Configuration/TypoScript/Main/Page.typoscript'
+@import 'EXT:restaurant_template/Configuration/TypoScript/Main/Form.typoscript'

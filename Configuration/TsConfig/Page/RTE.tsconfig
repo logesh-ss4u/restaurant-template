@@ -1,0 +1,2 @@
+# CKEditor preset for all rich text fields (registered in ext_localconf.php)
+RTE.default.preset = restaurant_template

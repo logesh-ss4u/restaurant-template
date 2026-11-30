@@ -1,0 +1,28 @@
+<f:if condition="{processedRow.tx_restauranttemplate_portfoliotitle}">
+    <strong><f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tt_content.tx_restauranttemplate_portfoliotitle" /></strong>
+    {processedRow.tx_restauranttemplate_portfoliotitle}<br>
+</f:if>
+<f:if condition="{processedRow.tx_restauranttemplate_portfoliosubtitle}">
+    <strong><f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tt_content.tx_restauranttemplate_portfoliosubtitle" /></strong>
+    {processedRow.tx_restauranttemplate_portfoliosubtitle}<br>
+</f:if>
+<f:if condition="{processedRow.tx_restauranttemplate_categoriesbox}">
+    <strong><f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tt_content.tx_restauranttemplate_categoriesbox" /></strong>
+<br><f:for each="{processedRow.tx_restauranttemplate_categoriesbox}" as="item">
+    <ul>
+        <li>
+            <f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tx_restauranttemplate_categoriesbox.tx_restauranttemplate_filtername" /> {item.tx_restauranttemplate_filtername}<br/>
+        </li>
+    </ul>
+</f:for>
+</f:if>
+<f:if condition="{processedRow.tx_restauranttemplate_portfolioitems}">
+    <strong><f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tt_content.tx_restauranttemplate_portfolioitems" /></strong>
+<br><f:for each="{processedRow.tx_restauranttemplate_portfolioitems}" as="item">
+    <ul>
+        <li>
+            <f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tx_restauranttemplate_portfolioitems.tx_restauranttemplate_fulltitleitem" /> {item.tx_restauranttemplate_fulltitleitem}<br/>
+        </li>
+    </ul>
+</f:for>
+</f:if>

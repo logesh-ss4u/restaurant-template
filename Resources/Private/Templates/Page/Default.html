@@ -1,0 +1,61 @@
+<f:layout name="Default" />
+<f:section name="Main">
+    <f:cObject typoscriptObjectPath="lib.dynamicContent" data="{colPos: '12'}" />
+    <div id="undefined-sticky-wrapper" class="sticky-wrapper"
+        style="height: 75px;">
+        <header class="header" style="">
+            <f:cObject typoscriptObjectPath="lib.dynamicContent"
+                data="{colPos: '13'}" />
+            <nav class="menu">
+                <f:render partial="Default" arguments="{_all}" />
+            </nav>
+            <nav id="nav2" role="navigation">
+                <a class="jump-menu" title="Show navigation">Show navigation</a>
+                <f:render partial="Default" arguments="{_all}" />
+            </nav>
+        </header>
+    </div>
+    <section id="Services">
+        <f:cObject typoscriptObjectPath="lib.dynamicContent"
+            data="{colPos: '8'}" />
+    </section>
+    <f:cObject typoscriptObjectPath="lib.dynamicContent" data="{colPos: '11'}" />
+    <div id="c11">
+        <article class="content light">
+            <div class="full">
+                <section class="half dontHide bg-image">
+                  <f:cObject typoscriptObjectPath="lib.dynamicContent"
+                    data="{colPos: '9'}" />
+                </section>
+                <f:cObject typoscriptObjectPath="lib.dynamicContent"
+                    data="{colPos: '10'}" />
+            </div>
+        </article>
+    </div>
+    <f:cObject typoscriptObjectPath="lib.dynamicContent" data="{colPos: '14'}" />
+    <div class="Contact"></div>
+    <section id="Contact">
+        <footer id="anchor6" class="footer light">
+            <div class="footer-container">
+                <f:cObject typoscriptObjectPath="lib.dynamicContent"
+                    data="{colPos: '7'}" />
+                <f:cObject typoscriptObjectPath="lib.dynamicContent"
+                    data="{colPos: '6'}" />
+            </div>
+        </footer>
+    </section>
+    <section class="footer-with-logo">
+        <div class="footer-col">
+            <f:cObject typoscriptObjectPath="lib.dynamicContent"
+                data="{colPos: '15'}" />
+        </div>
+        <div class="footer-col">
+            <f:cObject typoscriptObjectPath="lib.dynamicContent"
+                data="{colPos: '16'}" />
+        </div>
+        <div class="footer-col">
+            <f:cObject typoscriptObjectPath="lib.dynamicContent"
+                data="{colPos: '17'}" />
+        </div>
+    </section>
+</f:section>

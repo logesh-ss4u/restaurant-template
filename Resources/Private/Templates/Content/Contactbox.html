@@ -1,0 +1,24 @@
+<div class="foot-third dontHide">
+  
+  <div class="f-title-one"><f:if condition="{data.tx_restauranttemplate_contacttitleone}">{data.tx_restauranttemplate_contacttitleone}</f:if></div>
+  <div class="f-title-two"><f:if condition="{data.tx_restauranttemplate_contacttitletwo}">{data.tx_restauranttemplate_contacttitletwo}</f:if></div>
+  
+  <div class="f-data adress">
+    <img src="{f:uri.resource(path: 'EXT:restaurant_template/Resources/Public/Images/adress-ico.png')}" alt=""> 
+    <f:if condition="{data.tx_restauranttemplate_row1left}">{data.tx_restauranttemplate_row1left}</f:if>: 
+    <span><f:if condition="{data.tx_restauranttemplate_row1right}">{data.tx_restauranttemplate_row1right}</f:if></span>
+  </div>
+  
+  <div class="f-data phone">
+    <img src="{f:uri.resource(path: 'EXT:restaurant_template/Resources/Public/Images/phone-ico.png')}" alt=""> 
+    <f:if condition="{data.tx_restauranttemplate_row2left}">{data.tx_restauranttemplate_row2left}</f:if>: 
+    <span><f:if condition="{data.tx_restauranttemplate_row2right}">{data.tx_restauranttemplate_row2right}</f:if></span>
+  </div>
+  
+  <div class="f-data e-mail">
+    <img src="{f:uri.resource(path: 'EXT:restaurant_template/Resources/Public/Images/mail-ico.png')}" alt=""> 
+    <f:if condition="{data.tx_restauranttemplate_row3left}">{data.tx_restauranttemplate_row3left}</f:if>: 
+    <span><f:if condition="{data.tx_restauranttemplate_row3right}">{data.tx_restauranttemplate_row3right}</f:if></span>
+  </div>  
+  
+</div>

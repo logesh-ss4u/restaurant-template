@@ -1,0 +1,253 @@
+#####################################################
+#### CONTENT ELEMENTS OF THE RESTAURANT TEMPLATE ####
+#####################################################
+# The elements are rendered without the fluid_styled_content wrapper
+# (frame/anchor), exactly like in version 1.0.0.
+lib.restaurantTemplateContentElement = FLUIDTEMPLATE
+lib.restaurantTemplateContentElement {
+    templateRootPaths {
+        0 = EXT:restaurant_template/Resources/Private/Templates/Content/
+        10 = {$plugin.tx_restauranttemplate.view.templateRootPath}
+    }
+    partialRootPaths {
+        0 = EXT:restaurant_template/Resources/Private/Partials/Content/
+        10 = {$plugin.tx_restauranttemplate.view.partialRootPath}
+    }
+    layoutRootPaths {
+        0 = EXT:restaurant_template/Resources/Private/Layouts/Content/
+        10 = {$plugin.tx_restauranttemplate.view.layoutRootPath}
+    }
+    settings {
+        homePageUid = {$plugin.tx_restauranttemplate.settings.homePageUid}
+    }
+}
+
+tt_content.restauranttemplate_bannerslider =< lib.restaurantTemplateContentElement
+tt_content.restauranttemplate_bannerslider {
+    templateName = Bannerslider
+    dataProcessing {
+        10 = database-query
+        10 {
+            if.isTrue.field = tx_restauranttemplate_bannertitlesbox
+            table = tx_restauranttemplate_bannertitlesbox
+            pidInList.field = pid
+            where = {#parentid} = ###uid### AND {#parenttable} = 'tt_content'
+            markers.uid.field = uid
+            orderBy = sorting
+            as = data_tx_restauranttemplate_bannertitlesbox
+        }
+        20 = database-query
+        20 {
+            if.isTrue.field = tx_restauranttemplate_bannerimagesbox
+            table = tx_restauranttemplate_bannerimagesbox
+            pidInList.field = pid
+            where = {#parentid} = ###uid### AND {#parenttable} = 'tt_content'
+            markers.uid.field = uid
+            orderBy = sorting
+            as = data_tx_restauranttemplate_bannerimagesbox
+            dataProcessing {
+                10 = files
+                10 {
+                    if.isTrue.field = tx_restauranttemplate_bannerimage
+                    references.fieldName = tx_restauranttemplate_bannerimage
+                    references.table = tx_restauranttemplate_bannerimagesbox
+                    as = data_tx_restauranttemplate_bannerimage
+                }
+            }
+        }
+    }
+}
+
+tt_content.restauranttemplate_clientsbox =< lib.restaurantTemplateContentElement
+tt_content.restauranttemplate_clientsbox {
+    templateName = Clientsbox
+    dataProcessing {
+        10 = database-query
+        10 {
+            if.isTrue.field = tx_restauranttemplate_clientsboxmain
+            table = tx_restauranttemplate_clientsboxmain
+            pidInList.field = pid
+            where = {#parentid} = ###uid### AND {#parenttable} = 'tt_content'
+            markers.uid.field = uid
+            orderBy = sorting
+            as = data_tx_restauranttemplate_clientsboxmain
+            dataProcessing {
+                10 = files
+                10 {
+                    if.isTrue.field = tx_restauranttemplate_client1img
+                    references.fieldName = tx_restauranttemplate_client1img
+                    references.table = tx_restauranttemplate_clientsboxmain
+                    as = data_tx_restauranttemplate_client1img
+                }
+                20 = files
+                20 {
+                    if.isTrue.field = tx_restauranttemplate_client2img
+                    references.fieldName = tx_restauranttemplate_client2img
+                    references.table = tx_restauranttemplate_clientsboxmain
+                    as = data_tx_restauranttemplate_client2img
+                }
+            }
+        }
+    }
+}
+
+tt_content.restauranttemplate_contactbox =< lib.restaurantTemplateContentElement
+tt_content.restauranttemplate_contactbox {
+    templateName = Contactbox
+}
+
+tt_content.restauranttemplate_contactheadbox =< lib.restaurantTemplateContentElement
+tt_content.restauranttemplate_contactheadbox {
+    templateName = Contactheadbox
+}
+
+tt_content.restauranttemplate_contacthours =< lib.restaurantTemplateContentElement
+tt_content.restauranttemplate_contacthours {
+    templateName = Contacthours
+}
+
+tt_content.restauranttemplate_homelogo =< lib.restaurantTemplateContentElement
+tt_content.restauranttemplate_homelogo {
+    templateName = Homelogo
+    dataProcessing {
+        10 = files
+        10 {
+            if.isTrue.field = tx_restauranttemplate_logo
+            references.fieldName = tx_restauranttemplate_logo
+            references.table = tt_content
+            as = data_tx_restauranttemplate_logo
+        }
+    }
+}
+
+tt_content.restauranttemplate_ourteambox =< lib.restaurantTemplateContentElement
+tt_content.restauranttemplate_ourteambox {
+    templateName = Ourteambox
+    dataProcessing {
+        10 = database-query
+        10 {
+            if.isTrue.field = tx_restauranttemplate_businesscard
+            table = tx_restauranttemplate_businesscard
+            pidInList.field = pid
+            where = {#parentid} = ###uid### AND {#parenttable} = 'tt_content'
+            markers.uid.field = uid
+            orderBy = sorting
+            as = data_tx_restauranttemplate_businesscard
+            dataProcessing {
+                10 = files
+                10 {
+                    if.isTrue.field = tx_restauranttemplate_peopleimg
+                    references.fieldName = tx_restauranttemplate_peopleimg
+                    references.table = tx_restauranttemplate_businesscard
+                    as = data_tx_restauranttemplate_peopleimg
+                }
+            }
+        }
+    }
+}
+
+tt_content.restauranttemplate_portfoliobox =< lib.restaurantTemplateContentElement
+tt_content.restauranttemplate_portfoliobox {
+    templateName = Portfoliobox
+    dataProcessing {
+        10 = database-query
+        10 {
+            if.isTrue.field = tx_restauranttemplate_categoriesbox
+            table = tx_restauranttemplate_categoriesbox
+            pidInList.field = pid
+            where = {#parentid} = ###uid### AND {#parenttable} = 'tt_content'
+            markers.uid.field = uid
+            orderBy = sorting
+            as = data_tx_restauranttemplate_categoriesbox
+        }
+        20 = database-query
+        20 {
+            if.isTrue.field = tx_restauranttemplate_portfolioitems
+            table = tx_restauranttemplate_portfolioitems
+            pidInList.field = pid
+            where = {#parentid} = ###uid### AND {#parenttable} = 'tt_content'
+            markers.uid.field = uid
+            orderBy = sorting
+            as = data_tx_restauranttemplate_portfolioitems
+            dataProcessing {
+                10 = database-query
+                10 {
+                    if.isTrue.field = tx_restauranttemplate_categoriesitem
+                    table = tx_restauranttemplate_categoriesitem
+                    pidInList.field = pid
+                    where = {#parentid} = ###uid### AND {#parenttable} = 'tx_restauranttemplate_portfolioitems'
+                    markers.uid.field = uid
+                    orderBy = sorting
+                    as = data_tx_restauranttemplate_categoriesitem
+                }
+                20 = files
+                20 {
+                    if.isTrue.field = tx_restauranttemplate_thumbnailimage
+                    references.fieldName = tx_restauranttemplate_thumbnailimage
+                    references.table = tx_restauranttemplate_portfolioitems
+                    as = data_tx_restauranttemplate_thumbnailimage
+                }
+                30 = files
+                30 {
+                    if.isTrue.field = tx_restauranttemplate_imagesitem
+                    references.fieldName = tx_restauranttemplate_imagesitem
+                    references.table = tx_restauranttemplate_portfolioitems
+                    as = data_tx_restauranttemplate_imagesitem
+                }
+            }
+        }
+    }
+}
+
+tt_content.restauranttemplate_servicesheaderbox =< lib.restaurantTemplateContentElement
+tt_content.restauranttemplate_servicesheaderbox {
+    templateName = Servicesheaderbox
+    dataProcessing {
+        10 = database-query
+        10 {
+            if.isTrue.field = tx_restauranttemplate_servicesbox
+            table = tx_restauranttemplate_servicesbox
+            pidInList.field = pid
+            where = {#parentid} = ###uid### AND {#parenttable} = 'tt_content'
+            markers.uid.field = uid
+            orderBy = sorting
+            as = data_tx_restauranttemplate_servicesbox
+            dataProcessing {
+                10 = files
+                10 {
+                    if.isTrue.field = tx_restauranttemplate_serviceimage
+                    references.fieldName = tx_restauranttemplate_serviceimage
+                    references.table = tx_restauranttemplate_servicesbox
+                    as = data_tx_restauranttemplate_serviceimage
+                }
+                20 = database-query
+                20 {
+                    if.isTrue.field = tx_restauranttemplate_servicessubnamesbox
+                    table = tx_restauranttemplate_servicessubnamesbox
+                    pidInList.field = pid
+                    where = {#parentid} = ###uid### AND {#parenttable} = 'tx_restauranttemplate_servicesbox'
+                    markers.uid.field = uid
+                    orderBy = sorting
+                    as = data_tx_restauranttemplate_servicessubnamesbox
+                }
+            }
+        }
+    }
+}
+
+tt_content.restauranttemplate_skillsbox =< lib.restaurantTemplateContentElement
+tt_content.restauranttemplate_skillsbox {
+    templateName = Skillsbox
+    dataProcessing {
+        10 = database-query
+        10 {
+            if.isTrue.field = tx_restauranttemplate_skillnamebox
+            table = tx_restauranttemplate_skillnamebox
+            pidInList.field = pid
+            where = {#parentid} = ###uid### AND {#parenttable} = 'tt_content'
+            markers.uid.field = uid
+            orderBy = sorting
+            as = data_tx_restauranttemplate_skillnamebox
+        }
+    }
+}

@@ -1,0 +1,66 @@
+<div id="Home"></div>
+<div id="slides">
+    <div class="overlay"></div>
+    <ul class="slides-container"></ul>
+</div>
+<div id='slider-img'>
+    <f:if condition="{data_tx_restauranttemplate_bannerimagesbox}">
+        <f:for each="{data_tx_restauranttemplate_bannerimagesbox}"
+            as="data_item">
+            <f:if condition="{data_item.data_tx_restauranttemplate_bannerimage}">
+                <f:for each="{data_item.data_tx_restauranttemplate_bannerimage}"
+                    as="file">
+                    <f:image image="{file}" alt="{file.alternative}"
+                        title="{file.title}" />
+                </f:for>
+            </f:if>
+        </f:for>
+    </f:if>
+    <f:if condition="{data_tx_restauranttemplate_bannerimagesbox}">
+        <div class="slider-wrapper theme-default">
+            <div class="ribbon"></div>
+            <div id="t3s-headerslider" class="nivoSlider center-block m-x-auto"
+                style="height: auto; max-width: 1920px;">
+                <f:for each="{data_tx_restauranttemplate_bannerimagesbox}"
+                    as="data_item">
+                    <f:if
+                        condition="{data_item.data_tx_restauranttemplate_bannerimage}">
+                        <f:for
+                            each="{data_item.data_tx_restauranttemplate_bannerimage}"
+                            as="file">
+                            <f:image image="{file}" alt="{file.alternative}"
+                                title="{file.title}" />
+                        </f:for>
+                    </f:if>
+                </f:for>
+            </div>
+        </div>
+    </f:if>
+</div>
+<div class="main-title">
+    <div class="title-container">
+        <div class="welcome">{data.tx_restauranttemplate_bannertitle}</div>
+        <div class="second-title">
+            <span>{data.tx_restauranttemplate_bannersubtitle}</span>
+        </div>
+        <f:if condition="{data_tx_restauranttemplate_bannertitlesbox}">
+            <div>
+                <h1>
+                    <f:for each="{data_tx_restauranttemplate_bannertitlesbox}"
+                        as="data_item" iteration="bannerTitles">
+                        <f:if condition="{bannerTitles.index} == 0">
+                            <f:then>
+                                <span><f:if
+                                        condition="{data_item.data.tx_restauranttemplate_bannertitle}">{data_item.data.tx_restauranttemplate_bannertitle}</f:if></span>
+                            </f:then>
+                            <f:else>
+                                <span><f:if
+                                        condition="{data_item.data.tx_restauranttemplate_bannertitle}">{data_item.data.tx_restauranttemplate_bannertitle}</f:if></span>
+                            </f:else>
+                        </f:if>
+                    </f:for>
+                </h1>
+            </div>
+        </f:if>
+    </div>
+</div>

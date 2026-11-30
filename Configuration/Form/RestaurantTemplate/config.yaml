@@ -1,0 +1,10 @@
+# EXT:form configuration of the restaurant template.
+# TYPO3 14: discovered automatically (form set). TYPO3 13.4: registered via TypoScript
+# (Configuration/TypoScript/Main/Form.typoscript and ext_localconf.php).
+name: restaurant-template/form
+label: 'Restaurant Template'
+priority: 200
+
+persistenceManager:
+  allowedExtensionPaths:
+    1732785701: 'EXT:restaurant_template/Resources/Private/Forms/'

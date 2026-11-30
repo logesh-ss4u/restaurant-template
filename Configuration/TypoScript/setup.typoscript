@@ -1,0 +1,5 @@
+# Static TypoScript "Restaurant Template" (for sys_template based sites).
+# Sites using the site set "restaurant-template/site" must not include it.
+@import 'EXT:fluid_styled_content/Configuration/TypoScript/setup.typoscript'
+@import 'EXT:form/Configuration/TypoScript/setup.typoscript'
+@import 'EXT:restaurant_template/Configuration/TypoScript/Main/setup.typoscript'

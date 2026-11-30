@@ -1,0 +1,14 @@
+<f:if condition="{processedRow.tx_restauranttemplate_logo}">
+    <strong><f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tt_content.tx_restauranttemplate_logo" /></strong>
+<br><f:for each="{processedRow.tx_restauranttemplate_logo}" as="item">
+    <ul>
+        <li>
+            <f:translate key="LLL:EXT:core/Resources/Private/Language/locallang_tca.xlf:sys_file_reference.uid_local" /> {item.name}<br/>
+        </li>
+    </ul>
+</f:for>
+</f:if>
+<f:if condition="{processedRow.tx_restauranttemplate_logotext}">
+    <strong><f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tt_content.tx_restauranttemplate_logotext" /></strong>
+    {processedRow.tx_restauranttemplate_logotext}<br>
+</f:if>

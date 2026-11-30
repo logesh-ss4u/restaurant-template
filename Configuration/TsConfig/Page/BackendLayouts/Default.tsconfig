@@ -1,0 +1,79 @@
+# Backend layout "Default" (one page home page). Page property value: pagets__restaurant_template_default
+mod.web_layout.BackendLayouts.restaurant_template_default {
+    title = LLL:EXT:restaurant_template/Resources/Private/Language/locallang.xlf:backend_layout.default
+    icon = EXT:restaurant_template/Resources/Public/Images/BackendLayouts/default.png
+    config.backend_layout {
+        colCount = 3
+        rowCount = 9
+        rows {
+            1.columns.1 {
+                name = Logo
+                colPos = 13
+                identifier = logo
+                colspan = 3
+            }
+            2.columns.1 {
+                name = Banner Slider
+                colPos = 12
+                identifier = bannerSlider
+                colspan = 3
+            }
+            3.columns.1 {
+                name = Services Header
+                colPos = 8
+                identifier = servicesHeader
+                colspan = 3
+            }
+            4.columns.1 {
+                name = Our Team
+                colPos = 11
+                identifier = ourTeam
+                colspan = 3
+            }
+            5.columns {
+                1 {
+                    name = Our Skills
+                    colPos = 9
+                    identifier = ourSkills
+                }
+                2 {
+                    name = Our Clients
+                    colPos = 10
+                    identifier = ourClients
+                    colspan = 2
+                }
+            }
+            6.columns.1 {
+                name = Portfolio
+                colPos = 14
+                identifier = portfolio
+                colspan = 3
+            }
+            7.columns.1 {
+                name = Contact Header
+                colPos = 7
+                identifier = contactHeader
+                colspan = 3
+            }
+            8.columns.1 {
+                name = Contact Form / Map
+                colPos = 6
+                identifier = contactForm
+                colspan = 3
+            }
+            9.columns {
+                1 {
+                    name = Footer Logo
+                    colPos = 15
+                    identifier = footerLogo
+                }
+                2 {
+                    name = Copyrights
+                    colPos = 16
+                    identifier = copyrights
+                    colspan = 2
+                }
+            }
+        }
+    }
+}

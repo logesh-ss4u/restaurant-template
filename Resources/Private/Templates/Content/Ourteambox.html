@@ -1,0 +1,50 @@
+<article id="Team" class="content">
+  <h2 class="title one"><f:if condition="{data.tx_restauranttemplate_teamtitle}">{data.tx_restauranttemplate_teamtitle}</f:if></h2>
+  <div class="divider-line">
+    <span class="title two"><f:if condition="{data.tx_restauranttemplate_teamsubtitle}">{data.tx_restauranttemplate_teamsubtitle}</f:if></span>
+  </div>
+  <section class="team-box">
+    <div class="s-container team-grid">
+      <div class="t-list">
+        
+        <f:if condition="{data_tx_restauranttemplate_businesscard}">
+          <f:for each="{data_tx_restauranttemplate_businesscard}" as="data_item"> 
+            <div class="t-element dontHide">
+              
+              <div class="t-photo">
+                <!-- <div class="image-hover-overlay"></div>
+                <span class="f-category"></span> 
+                <f:if condition="{data_item.data.tx_restauranttemplate_peopelemail}">
+                  <a href="mailto:{data_item.data.tx_restauranttemplate_peopelemail}"><div class="portfolio-meta">
+                    <div>{data_item.data.tx_restauranttemplate_peopleemailleft}@<br />{data_item.data.tx_restauranttemplate_peopleemailright}</div>
+                  </div></a> 
+                </f:if>    -->
+                <f:if condition="{data_item.data_tx_restauranttemplate_peopleimg}">
+                  <f:for each="{data_item.data_tx_restauranttemplate_peopleimg}" as="file">
+                    <f:image image="{file}" alt="{file.alternative}" title="{file.title}" />
+                  </f:for>
+                </f:if>
+              </div>
+              
+              <div class="t-data">
+                <div class="t-name"><f:if condition="{data_item.data.tx_restauranttemplate_peoplename}">{data_item.data.tx_restauranttemplate_peoplename}</f:if></div>
+                <div class="t-info"><f:if condition="{data_item.data.tx_restauranttemplate_peopleposition}">{data_item.data.tx_restauranttemplate_peopleposition}</f:if></div>
+                <!-- <div class="t-spacer"></div>
+                <div class="t-social">
+                  <div class="in-social">    
+                    <f:if condition="{data_item.data.tx_restauranttemplate_sociallink1}"><f:link.external uri="{data_item.data.tx_restauranttemplate_sociallink1}" class="ts facebook" target="_blank"></f:link.external></f:if>
+                    <f:if condition="{data_item.data.tx_restauranttemplate_sociallink2}"><f:link.external uri="{data_item.data.tx_restauranttemplate_sociallink2}" class="ts twitter" target="_blank"></f:link.external></f:if>
+                    <f:if condition="{data_item.data.tx_restauranttemplate_sociallink3}"><f:link.external uri="{data_item.data.tx_restauranttemplate_sociallink3}" class="ts tumblr" target="_blank"></f:link.external></f:if>
+                  </div>
+                </div> -->
+              </div> 
+              
+            </div>
+          </f:for>     
+        </f:if>
+        
+      </div>
+    </div>
+  </section>
+  <div class="clearfix"></div>
+</article>

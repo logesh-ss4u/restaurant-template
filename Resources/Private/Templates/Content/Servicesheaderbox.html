@@ -1,0 +1,28 @@
+<div class="clear"></div>
+<article id="anchor3" class="content">
+  <h2 class="title one"><f:if condition="{data.tx_restauranttemplate_servicestitle}">{data.tx_restauranttemplate_servicestitle}</f:if></h2>
+  <div class="divider-line">
+    <span class="title two"><f:if condition="{data.tx_restauranttemplate_servicetexttop}">{data.tx_restauranttemplate_servicetexttop}</f:if></span>
+  </div>
+  <div class="s-container services-container">
+    <section class="services">
+      
+      <f:if condition="{data_tx_restauranttemplate_servicesbox}">
+        <f:for each="{data_tx_restauranttemplate_servicesbox}" as="data_item" iteration="serviceItem">
+          
+          <div class="sl-element dontHide">
+            <f:if condition="{data_item.data_tx_restauranttemplate_serviceimage}">
+              <f:for each="{data_item.data_tx_restauranttemplate_serviceimage}" as="file">
+                <f:image image="{file}" alt="{file.alternative}" title="{file.title}" />
+              </f:for>
+            </f:if>
+            <p class="sl-title">{data_item.data.tx_restauranttemplate_servicemaintitle}</p>
+          </div>  
+          
+        </f:for>
+      </f:if> 
+      
+      <div class="clear"></div>
+    </section>
+  </div>
+</article>

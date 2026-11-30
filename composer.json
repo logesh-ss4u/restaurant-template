@@ -1,0 +1,44 @@
+{
+    "name": "restaurant_template/restaurant_template",
+    "type": "typo3-cms-extension",
+    "description": "Restaurant - One page responsive template for restaurants, bakeries, small businesses and startups. Works only in a fresh TYPO3 installation: the demo data replaces existing pages.",
+    "homepage": "https://www.softsolutions4u.com/",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Soft Solutions4U",
+            "role": "Developer"
+        }
+    ],
+    "keywords": [
+        "TYPO3",
+        "template",
+        "distribution",
+        "restaurant",
+        "one page"
+    ],
+    "require": {
+        "php": "^8.2",
+        "typo3/cms-core": "^13.4 || ^14.3",
+        "typo3/cms-backend": "^13.4 || ^14.3",
+        "typo3/cms-frontend": "^13.4 || ^14.3",
+        "typo3/cms-fluid": "^13.4 || ^14.3",
+        "typo3/cms-fluid-styled-content": "^13.4 || ^14.3",
+        "typo3/cms-rte-ckeditor": "^13.4 || ^14.3",
+        "typo3/cms-form": "^13.4 || ^14.3"
+    },
+    "suggest": {
+        "clickstorm/go-maps-ext": "Map of the demo site (^8.1)",
+        "clickstorm/cs-seo": "Additional SEO fields (^9 for TYPO3 13.4, ^10 for TYPO3 14.3)"
+    },
+    "autoload": {
+        "psr-4": {
+            "RestaurantTemplate\\RestaurantTemplate\\": "Classes/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "restaurant_template"
+        }
+    }
+}

@@ -1,0 +1,6 @@
+# EXT:form configuration (booking form). TYPO3 14 discovers
+# Configuration/Form/RestaurantTemplate/config.yaml automatically (form set);
+# TYPO3 13.4 needs the TypoScript registration (backend: ext_localconf.php).
+[typo3.branch == "13.4"]
+plugin.tx_form.settings.yamlConfigurations.1732785701 = EXT:restaurant_template/Configuration/Form/RestaurantTemplate/config.yaml
+[END]

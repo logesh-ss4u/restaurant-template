@@ -1,0 +1,25 @@
+<f:if condition="{processedRow.tx_restauranttemplate_clientstitleone}">
+    <strong><f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tt_content.tx_restauranttemplate_clientstitleone" /></strong>
+    {processedRow.tx_restauranttemplate_clientstitleone}<br>
+</f:if>
+<f:if condition="{processedRow.tx_restauranttemplate_clientstitletwo}">
+    <strong><f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tt_content.tx_restauranttemplate_clientstitletwo" /></strong>
+    {processedRow.tx_restauranttemplate_clientstitletwo}<br>
+</f:if>
+<f:if condition="{processedRow.tx_restauranttemplate_clientsboxmain}">
+    <strong><f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tt_content.tx_restauranttemplate_clientsboxmain" /></strong>
+<br><f:for each="{processedRow.tx_restauranttemplate_clientsboxmain}" as="item">
+    <ul>
+        <li>
+            <f:translate key="LLL:EXT:restaurant_template/Resources/Private/Language/locallang_db.xlf:tx_restauranttemplate_clientsboxmain.tx_restauranttemplate_client1img" /><br/>
+<f:for each="{item.tx_restauranttemplate_client1img}" as="item_item">
+    <ul>
+        <li>
+            <f:translate key="LLL:EXT:core/Resources/Private/Language/locallang_tca.xlf:sys_file_reference.uid_local" /> {item_item.name}<br/>
+        </li>
+    </ul>
+</f:for>
+        </li>
+    </ul>
+</f:for>
+</f:if>

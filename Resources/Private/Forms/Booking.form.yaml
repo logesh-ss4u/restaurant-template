@@ -1,0 +1,124 @@
+# Booking form of the restaurant template (TYPO3 core form framework, EXT:form).
+# Replaces the powermail "Booking Form" of version 1.0.0.
+# Change the receiver address in the EmailToReceiver finisher (or override it in the
+# content element: tab "Plugin" > "Override finisher settings").
+identifier: booking
+label: 'Booking Form'
+type: Form
+prototypeName: standard
+renderingOptions:
+  submitButtonLabel: 'Book Now'
+finishers:
+  - identifier: EmailToReceiver
+    options:
+      subject: 'New booking request'
+      recipients:
+        restaurant@test.com: 'Restaurant'
+      senderAddress: restaurant@test.com
+      senderName: 'Restaurant Template'
+      replyToRecipients:
+        '{email}': '{firstname} {lastname}'
+      addHtmlPart: true
+      title: 'New booking request'
+  - identifier: Confirmation
+    options:
+      message: 'Thank you for your booking request. We will confirm it via e-mail or phone.'
+renderables:
+  - type: Page
+    identifier: page-1
+    label: ''
+    renderables:
+      - type: Text
+        identifier: firstname
+        label: 'First Name'
+        properties:
+          containerClassAttribute: 'input rt-field rt-field-half'
+          fluidAdditionalAttributes:
+            placeholder: 'First Name*'
+        validators:
+          - identifier: NotEmpty
+      - type: Text
+        identifier: lastname
+        label: 'Last Name'
+        properties:
+          containerClassAttribute: 'input rt-field rt-field-half'
+          fluidAdditionalAttributes:
+            placeholder: 'Last Name*'
+        validators:
+          - identifier: NotEmpty
+      - type: Email
+        identifier: email
+        label: 'E-mail Address'
+        properties:
+          containerClassAttribute: 'input rt-field rt-field-half rt-clear'
+          fluidAdditionalAttributes:
+            placeholder: 'E-mail Address*'
+        validators:
+          - identifier: NotEmpty
+          - identifier: EmailAddress
+      - type: Telephone
+        identifier: phone
+        label: 'Phone Number'
+        properties:
+          containerClassAttribute: 'input rt-field rt-field-half'
+          fluidAdditionalAttributes:
+            placeholder: 'Phone Number'
+      - type: Date
+        identifier: date
+        label: 'Date'
+        properties:
+          containerClassAttribute: 'input rt-field rt-field-third rt-clear'
+        validators:
+          - identifier: DateTime
+      - type: SingleSelect
+        identifier: time
+        label: 'Time'
+        properties:
+          containerClassAttribute: 'input rt-field rt-field-third'
+          prependOptionLabel: 'Time*'
+          options:
+            '09:00': '09:00'
+            '09:30': '09:30'
+            '10:00': '10:00'
+            '10:30': '10:30'
+            '11:00': '11:00'
+            '11:30': '11:30'
+            '12:00': '12:00'
+            '12:30': '12:30'
+            '13:00': '13:00'
+            '13:30': '13:30'
+            '14:00': '14:00'
+            '14:30': '14:30'
+            '15:00': '15:00'
+            '15:30': '15:30'
+            '16:00': '16:00'
+            '16:30': '16:30'
+            '17:00': '17:00'
+            '17:30': '17:30'
+            '18:00': '18:00'
+            '18:30': '18:30'
+            '19:00': '19:00'
+            '19:30': '19:30'
+            '20:00': '20:00'
+            '20:30': '20:30'
+        validators:
+          - identifier: NotEmpty
+      - type: SingleSelect
+        identifier: persons
+        label: 'Persons'
+        properties:
+          containerClassAttribute: 'input rt-field rt-field-third'
+          prependOptionLabel: 'Persons*'
+          options:
+            '1 person': '1 person'
+            '2 persons': '2 persons'
+            '3 persons': '3 persons'
+            '4 persons': '4 persons'
+            '5 persons': '5 persons'
+            '6 persons': '6 persons'
+            '7 persons': '7 persons'
+            '8 persons': '8 persons'
+            '9 persons': '9 persons'
+            '10 persons': '10 persons'
+        validators:
+          - identifier: NotEmpty

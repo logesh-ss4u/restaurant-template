@@ -1,0 +1,12 @@
+<div class="logo">
+<a href="/">
+<f:if condition="{data_tx_restauranttemplate_logo}">
+    <f:for each="{data_tx_restauranttemplate_logo}" as="file">
+        <f:image image="{file}" alt="{file.alternative}" title="{file.title}" />
+    </f:for>
+</f:if>
+<f:if condition="{data.tx_restauranttemplate_logotext}">
+    {data.tx_restauranttemplate_logotext}<br />
+</f:if>
+</a>
+</div>
