@@ -33,7 +33,7 @@ booking form based on the TYPO3 core form framework (EXT:form).
 | Extension Key | `restaurant_template` |
 | Composer Package | `restaurant_template/restaurant_template` |
 | Extension Version | 2.0.0 |
-| TYPO3 Compatibility | TYPO3 13.4 LTS and 14.3 LTS (all patch releases) |
+| TYPO3 Compatibility | TYPO3 v13 and v14 (all patch releases)  |
 | PHP | 8.2 – 8.5 |
 | Installation Method | Composer (this guide) |
 
